@@ -1,0 +1,2 @@
+Type	pkl_path
+Ingredient	results/target_libraries/tcm_ingredient2target-ingredient2target.pkl

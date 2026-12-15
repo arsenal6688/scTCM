@@ -1,0 +1,4 @@
+Name	Type	PKL_path	Parameters
+105119	Ingredient	results/target_libraries/tcm_ing2targetall.pkl	0.7,NA,NA
+DAN SHEN	Herb	results/target_libraries/tcm_herb2targetall.pkl	1.0,1.2,NA
+Qishenyiqi Diwan	Formula	results/target_libraries/tcm_form2targetall.pkl	1.3,NA,NA

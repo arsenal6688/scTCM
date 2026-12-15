@@ -1,0 +1,2 @@
+# Dependencies for the frozen QSYQ Consensus validation workflow.
+matplotlib>=3.6.0

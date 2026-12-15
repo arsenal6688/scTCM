@@ -1,0 +1,4 @@
+Type	PKL_path
+Ingredient	results/target_libraries/tcm_ing2targetall.pkl
+Herb	results/target_libraries/tcm_herb2targetall.pkl
+Formula	results/target_libraries/tcm_form2targetall.pkl

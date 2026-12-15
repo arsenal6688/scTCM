@@ -1,0 +1,9 @@
+source_row_id,formula_name,expected_overlap_count,route,route_evidence,selection_note
+18468,JIAN XIN PIAN,3,oral,"Tablet for oral administration.","Represents SAN QI + JIANG XIANG + DAN SHEN overlap."
+11303,FUFANG XUESHUANTONG JIAONANG,3,oral,"Capsule for oral administration.","Represents SAN QI + DAN SHEN + HUANG QI overlap."
+7164,DAN QI PIAN,2,oral,"Tablet for oral administration.","Represents SAN QI + DAN SHEN overlap."
+10562,FU FANG SAN QI KOU FU YE,2,oral,"Oral liquid.","Represents SAN QI + HUANG QI overlap."
+16204,HUO LI SU KOU FU YE,2,oral,"Oral liquid.","Represents HUANG QI + DAN SHEN overlap."
+42490,ZIXINYIN KOUFUYE,1,oral,"Oral liquid.","Represents SAN QI-only overlap."
+7266,DANDENG TONGNAO JIAONANG,1,oral,"Capsule for oral administration.","Represents DAN SHEN-only overlap."
+14762,HUA SHA BAO HUA WAN,1,oral,"Traditional directions specify one pill taken with tea.","Represents JIANG XIANG-only overlap."
